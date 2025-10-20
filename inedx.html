@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to My Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#media">Media</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+
+   
+        <section id="about">
+            <h2>About Me</h2>
+            <article>
+                <p>Hello! I'm Faisal, a passionate designer and branding creator who helps startups and business owners
+                    bring their ideas to life through design and creativity.</p>
+                <p>Here are a few things I love doing:</p>
+                <ul>
+                    <li>Brand Identity Design</li>
+                    <li>Creative Direction</li>
+                    <li>Digital Storytelling</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="work">
+            <h2>My Work</h2>
+            <article>
+                <p>Below is a simple table showing some of my completed projects:</p>
+
+                <table border="1" cellpadding="8">
+                    <thead>
+                        <tr>
+                            <th>Project Name</th>
+                            <th>Type</th>
+                            <th>Year</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Café Branding</td>
+                            <td>Visual Identity</td>
+                            <td>2024</td>
+                        </tr>
+                        <tr>
+                            <td>Tech Website</td>
+                            <td>Web Design</td>
+                            <td>2025</td>
+                        </tr>
+                        <tr>
+                            <td>Fashion Logo</td>
+                            <td>Logo Design</td>
+                            <td>2025</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume">
+            <h2>Resume</h2>
+            <p>You can <a href="resume.html">view my resume</a> or <a href="files/resume.pdf" download>download it
+                    here</a>.</p>
+        </section>
+
+        <section id="media">
+            <h2>Media</h2>
+
+            <h3>Intro Video</h3>
+            <video width="400" controls>
+                <source src="media/intro.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+            <h3>Background Music</h3>
+            <audio controls>
+                <source src="media/background.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Send a Message</legend>
+
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name" required><br><br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required><br><br>
+
+                    <label for="subject">Subject:</label><br>
+                    <input type="text" id="subject" name="subject"><br><br>
+
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+                    <input type="submit" value="Send">
+                    <input type="reset" value="Clear">
+                </fieldset>
+            </form>
+        </section>
+
+    </main>
+
+   
+    <footer>
+        <p>© 2025 Faisal. All rights reserved.</p>
+        <p><a href="#top">Back to Top</a></p>
+    </footer>
+</body>
+
+</html>
